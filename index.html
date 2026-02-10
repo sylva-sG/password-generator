@@ -15,3 +15,15 @@
     <a href="about.html">About</a>
   </nav>
 </header>
+<main class="card">
+  <form id="generatorForm">
+    <label>Password Length
+      <input type="number" id="length" min="8" max="32" value="16" />
+    </label>
+
+    <label><input type="checkbox" id="upper" checked /> Uppercase</label>
+    <label><input type="checkbox" id="numbers" checked /> Numbers</label>
+    <label><input type="checkbox" id="symbols" checked /> Symbols</label>
+
+    <button type="submit">Generate Password</button>
+  </form>
