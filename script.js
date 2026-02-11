@@ -61,3 +61,10 @@ if (unlockBtn) {
       vaultList.appendChild(li);
     });
   };
+}
+  /* ===== Helper Function ===== */
+function generatePassword(chars, length) {
+  const array = new Uint32Array(length);
+  crypto.getRandomValues(array);
+  return Array.from(array, x => chars[x % chars.length]).join("");
+}
