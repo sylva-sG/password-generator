@@ -8,3 +8,14 @@ body {
   background: linear-gradient(135deg, #020617, #0f172a);
   color: #e5e7eb;
 }
+header {
+  padding: 20px;
+  text-align: center;
+  background: #020617;
+}
+nav a {
+  color: #38bdf8;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
