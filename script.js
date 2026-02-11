@@ -32,3 +32,8 @@ form.addEventListener("submit", e => {
     strengthText.style.color = "lightgreen";
   }
 });
+function generatePassword(chars, length) {
+  const array = new Uint32Array(length);
+  window.crypto.getRandomValues(array);
+  return Array.from(array, x => chars[x % chars.length]).join("");
+}
