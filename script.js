@@ -37,3 +37,10 @@ function generatePassword(chars, length) {
   window.crypto.getRandomValues(array);
   return Array.from(array, x => chars[x % chars.length]).join("");
 }
+// Copy button
+copyBtn.onclick = () => {
+  if (!passwordField.value) return;
+  navigator.clipboard.writeText(passwordField.value);
+  copyBtn.textContent = "Copied ✔";
+  setTimeout(() => (copyBtn.textContent = "Copy"), 1500);
+};
