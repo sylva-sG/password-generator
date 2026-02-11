@@ -44,24 +44,7 @@ copyBtn.onclick = () => {
   copyBtn.textContent = "Copied ✔";
   setTimeout(() => (copyBtn.textContent = "Copy"), 1500);
 };
-/* ===== Vault Unlock ===== */
-const unlockBtn = document.getElementById("unlock");
-if (unlockBtn) {
-  unlockBtn.onclick = () => {
-    const master = masterInput.value;
-    const data = JSON.parse(localStorage.getItem("vault")) || [];
 
-    vaultLock.classList.add("hidden");
-    vaultList.classList.remove("hidden");
-
-    vaultList.innerHTML = "";
-    data.forEach(item => {
-      const li = document.createElement("li");
-      li.textContent = `Saved password (encrypted) — ${item.date}`;
-      vaultList.appendChild(li);
-    });
-  };
-}
   /* ===== Helper Function ===== */
 function generatePassword(chars, length) {
   const array = new Uint32Array(length);
