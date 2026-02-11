@@ -31,3 +31,45 @@ label {
   display: block;
   margin-bottom: 10px;
 }
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #22c55e;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.output button {
+  background: #38bdf8;
+}
+
+.warning {
+  color: #facc15;
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+ul li {
+  background: #0f172a;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
