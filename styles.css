@@ -19,6 +19,9 @@ nav a {
   text-decoration: none;
   font-weight: 500;
 }
+a:hover{
+  color: red;
+}
 .card {
   max-width: 420px;
   margin: 40px auto;
